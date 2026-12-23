@@ -7,4 +7,5 @@
 - Blocked: OpenCode integration, permissions, process-tree cancellation, packaged Electron SQLite, network isolation and cloud provider path.
 - Setup: Electron postinstall stalled and was interrupted. Do not assume dependencies are fully installed. The initial install used the checkout's node_modules; independent QA must use a disposable non-OneDrive checkout.
 - `pnpm doctor` invokes pnpm's own diagnostic; `pnpm run doctor` invokes the incomplete project diagnostic.
-- Recovery: finish the harness, packaging, evidence and independent review before owner acceptance. Do not push.
+- Recovery: finish the harness, packaging, evidence and independent review before owner acceptance.
+- Updated owner authorization: automatic development checkpoint commits and pushes to `origin/Clerans` are now authorized. This supersedes the earlier no-push restriction for that destination only. See `scripts/AUTO_CHECKPOINT.md`; backups do not imply milestone validation or Phase 0 acceptance.
