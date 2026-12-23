@@ -3,5 +3,8 @@ dist/
 .env*
 !.env.example
 reports/*.json
+!reports/PHASE_0_RESULTS.json
 *.sqlite*
 *.log
+.vitest/
+release/

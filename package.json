@@ -1,0 +1,31 @@
+{
+  "name": "javris-phase0",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "test": "vitest run",
+    "doctor": "tsx src/cli.ts doctor",
+    "test:ollama": "tsx src/cli.ts ollama",
+    "test:opencode": "tsx src/cli.ts opencode",
+    "test:sqlite": "tsx src/cli.ts sqlite",
+    "verify:phase0": "tsx src/cli.ts verify"
+  },
+  "dependencies": {
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.2",
+    "@types/node": "24.10.1",
+    "better-sqlite3": "12.8.0",
+    "electron": "41.9.1",
+    "eslint": "9.39.2",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.50.1",
+    "vitest": "4.0.18"
+  }
+}

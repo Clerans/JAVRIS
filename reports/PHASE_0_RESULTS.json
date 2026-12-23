@@ -1,0 +1,85 @@
+{
+  "timestamp": "2026-12-23T12:54:14.009Z",
+  "results": [
+    {
+      "name": "environment",
+      "status": "Pass",
+      "detail": "win32 10.0.26200; CPUs 8; total RAM 22 GiB; free RAM 3 GiB"
+    },
+    {
+      "name": "node",
+      "status": "Pass",
+      "detail": "v24.23.0"
+    },
+    {
+      "name": "pnpm",
+      "status": "Pass",
+      "detail": "12.29.0"
+    },
+    {
+      "name": "git",
+      "status": "Pass",
+      "detail": "git version 2.45.2.windows.1"
+    },
+    {
+      "name": "opencode",
+      "status": "Pass",
+      "detail": "1.19.6"
+    },
+    {
+      "name": "ollama",
+      "status": "Pass",
+      "detail": "ollama version is 0.40.7"
+    },
+    {
+      "name": "api/chat",
+      "status": "Pass",
+      "detail": "HTTP 200; 1264 ms; response shape present"
+    },
+    {
+      "name": "v1/chat/completions",
+      "status": "Pass",
+      "detail": "HTTP 200; 601 ms; response shape present"
+    },
+    {
+      "name": "structured tool call",
+      "status": "Fail",
+      "detail": "unsupported"
+    },
+    {
+      "name": "streaming",
+      "status": "Pass",
+      "detail": "3 events; completion true"
+    },
+    {
+      "name": "disposable Git fixture",
+      "status": "Pass",
+      "detail": "Synthetic repository initialized outside OneDrive; intentionally failing arithmetic exited 1"
+    },
+    {
+      "name": "system Node SQLite",
+      "status": "Pass",
+      "detail": "In-memory write/read on Node v24.23.0; ABI 137"
+    },
+    {
+      "name": "packaged Electron SQLite",
+      "status": "Blocked",
+      "detail": "Packaged probe not implemented."
+    },
+    {
+      "name": "OpenCode integration",
+      "status": "Blocked",
+      "detail": "Session, permission and process isolation probes not implemented."
+    },
+    {
+      "name": "network isolation",
+      "status": "Blocked",
+      "detail": "Independent operating-system enforcement and observation unavailable."
+    },
+    {
+      "name": "cloud provider",
+      "status": "Blocked",
+      "detail": "Cloud AI requests prohibited for this implementation."
+    }
+  ]
+}
